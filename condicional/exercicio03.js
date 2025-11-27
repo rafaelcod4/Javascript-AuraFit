@@ -1,0 +1,1 @@
+let numero = prompt("Informe o numero inteiro:  ")
